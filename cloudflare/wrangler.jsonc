@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-chatbot-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-24",
+  "workers_dev": true,
+  "vars": { "FIREBASE_PROJECT_ID": "ai-chatbot-ask-ai-bot" },
+  "d1_databases": [{ "binding": "QUOTAS", "database_name": "ai-chatbot-quotas", "database_id": "303f8636-5fc3-4299-8eb2-67bb99e83313" }]
+}

@@ -1,0 +1,13 @@
+{
+  "auth": {
+    "providers": {
+      "anonymous": true
+    }
+  },
+  "database": {
+    "rules": "firebase.database.rules.json"
+  },
+  "functions": {
+    "source": "functions"
+  }
+}

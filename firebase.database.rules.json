@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+      "AIChat bot": {
+        ".read": false,
+        ".write": false
+      },
+      "config": {
+        "openai_api_key": {
+          ".read": false,
+          ".write": false
+        }
+      },
+      "aiProxyLimits": {
+        ".read": false,
+        ".write": false
+      }
+  }
+}

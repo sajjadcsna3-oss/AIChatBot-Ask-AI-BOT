@@ -1,0 +1,41 @@
+# macOS and Xcode local state
+.DS_Store
+**/xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+*.xcarchive
+*.ipa
+*.dSYM/
+
+# Installed dependencies and tool caches
+node_modules/
+.pnpm-store/
+.firebase/
+.wrangler/
+
+# Credentials and local environment
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+**/GoogleService-Info.plist
+**/*service-account*.json
+**/*serviceAccount*.json
+
+# Temporary files and local backups
+*.log
+*.tmp
+*~
+Recovery/
+
+# Local sample and reference images, not app assets
+/ChatGPT Image Dec 7, 2026, 05_41_13 PM.png
+/USACoinb.png
+/USACoinback.png
+/coin-front-test.png
+/coin-back-test.png
